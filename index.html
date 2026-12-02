@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rotela Cabral — Estudio Jurídico</title>
+  <meta name="description" content="Estudio jurídico para particulares y empresas: laboral, civil y familia, comercial, inmobiliario y sucesiones. Atención presencial y online.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#inicio" aria-label="Rotela Cabral, inicio">Rotela Cabral</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="menu" aria-label="Principal">
+        <a href="#areas">Áreas de práctica</a>
+        <a href="#estudio">El Estudio</a>
+        <a href="#faq">Guías / FAQ</a>
+        <a class="btn btn-sm" href="#orientador">Agendar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="inicio" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Asesoramiento legal para personas y empresas</p>
+          <h1>Soluciones legales claras, con un plan antes de actuar.</h1>
+          <p class="lead">Te explicamos tu situación en lenguaje simple, evaluamos alternativas reales y te acompañamos en cada etapa, sin sorpresas.</p>
+          <div class="cta">
+            <a class="btn" href="#orientador">Agendar consulta</a>
+            <a class="btn btn-ghost" href="#areas">Ver áreas de práctica</a>
+          </div>
+        </div>
+
+        <aside class="card summary" aria-label="Resumen del estudio">
+          <h2>Cómo trabajamos</h2>
+          <ul class="ticks">
+            <li><strong>Atención personalizada.</strong> Cada caso lo lleva un abogado responsable.</li>
+            <li><strong>Pasos claros.</strong> Sabés qué sigue, cuánto puede demorar y qué cuesta.</li>
+            <li><strong>Presencial y online.</strong> Consultas en el estudio, por videollamada o teléfono.</li>
+            <li><strong>Confidencialidad.</strong> Secreto profesional desde el primer contacto.</li>
+          </ul>
+          <p class="small">Respuesta a consultas en menos de 1 día hábil.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="areas" class="sec">
+      <div class="wrap">
+        <p class="eyebrow">Áreas de práctica</p>
+        <h2>¿En qué podemos ayudarte?</h2>
+        <div class="chips" role="group" aria-label="Filtrar áreas"></div>
+        <div id="area-grid" class="grid4"></div>
+        <div id="area-detail" class="card detail" tabindex="-1" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <section id="orientador" class="sec alt">
+      <div class="wrap narrow">
+        <p class="eyebrow">Orientador rápido</p>
+        <h2>Armá tu consulta en 4 pasos</h2>
+        <p class="lead">Respondé unas preguntas y generamos un resumen para que la primera conversación sea más útil.</p>
+        <div class="card triage" id="triage" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="estudio" class="sec">
+      <div class="wrap">
+        <p class="eyebrow">El Estudio</p>
+        <h2>Un proceso transparente, en tres etapas</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num" aria-hidden="true">1</span>
+            <div class="step-body">
+              <h3>Diagnóstico inicial</h3>
+              <p>Escuchamos tu caso, revisamos documentación y te decimos con franqueza si hay base legal.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">2</span>
+            <div class="step-body">
+              <h3>Estrategia y viabilidad</h3>
+              <p>Planteamos alternativas (negociar, mediar o litigar), plazos probables y costos estimados.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">3</span>
+            <div class="step-body">
+              <h3>Gestión y seguimiento</h3>
+              <p>Ejecutamos el plan y te informamos cada avance relevante, sin que tengas que perseguirnos.</p>
+            </div>
+          </li>
+        </ol>
+        <div id="team" class="grid3"></div>
+        <p class="small">Los perfiles son ilustrativos: reemplazalos por los datos reales del estudio.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="sec alt">
+      <div class="wrap narrow">
+        <p class="eyebrow">Guías / FAQ</p>
+        <h2>Preguntas frecuentes</h2>
+        <div id="faq-list" class="acc"></div>
+      </div>
+    </section>
+
+    <section id="contacto" class="sec">
+      <div class="wrap contact">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>Contanos tu situación</h2>
+          <p class="lead">Te respondemos para coordinar una primera consulta.</p>
+          <address>
+            Av. Corrientes 1234, piso 5<br>
+            C1043 Buenos Aires<br>
+            <a href="tel:+541100000000">+54 11 0000-0000</a><br>
+            <a href="mailto:consultas@rotelacabral.example">consultas@rotelacabral.example</a><br>
+            Lun a vie, 9 a 18 h
+          </address>
+        </div>
+
+        <form id="form" class="card" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre y apellido</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+            <p class="err" id="e-nombre" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <p class="err" id="e-email" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="tel">Teléfono (opcional)</label>
+            <input id="tel" name="tel" type="tel" autocomplete="tel">
+            <p class="err" id="e-tel" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="mensaje">Tu consulta</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            <p class="err" id="e-mensaje" role="alert"></p>
+          </div>
+
+          <div class="field check">
+            <input id="ok" name="ok" type="checkbox" required>
+            <label for="ok">Acepto que el estudio use estos datos para responder mi consulta.</label>
+            <p class="err" id="e-ok" role="alert"></p>
+          </div>
+
+          <button class="btn" type="submit">Enviar consulta</button>
+          <p id="form-ok" class="okmsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© <span id="y"></span> Rotela Cabral. La información de este sitio es orientativa y no reemplaza el asesoramiento legal personalizado.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
